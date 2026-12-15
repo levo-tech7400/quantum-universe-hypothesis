@@ -2,6 +2,12 @@
 
 **Author:** Levent Erdost
 
+## Why I Am Sharing This
+
+In the 1800s and early 1900s, thought experiments were very important. In my view, what defines our world today was achieved and developed by starting from them. Today, however, ideas that step outside certain protocols are not even considered. Everything is expected to stay within a framework of proofs, rules, committees and procedures.
+
+I do not think it has to be this way. This hypothesis is something I thought through myself, but I do not have the means to test it or to prove whether it is true. That is why I felt the need to share it here. Perhaps it will be useful to someone. In the future, someone who has the means and the wish to research it may want to evaluate it.
+
 ## The Rendering of Everyday Reality: A Macro Reflection of Quantum Behaviour
 
 In everyday perception, the same principle that governs quantum uncertainty also applies to the reality we live in. When we observe a stone, a bird or a smartphone, the system (or consciousness) renders only what is needed for a coherent image of that object. When the system renders the whole object, it does not need to know where every electron is. As long as the overall structure remains coherent, the exact position of each subatomic particle is unimportant. The system recalculates the necessary details only when they are observed; what matters is not the invisible components inside, but the stability of the rendered whole.
