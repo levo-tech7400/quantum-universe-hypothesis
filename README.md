@@ -33,3 +33,7 @@ Levent Erdost
 ## Reference
 
 - G. Barontini, "Testing the problem of time with cold atoms," *Physical Review Research* **8**, L022047 (2026). https://journals.aps.org/prresearch/abstract/10.1103/1h9j-df4k (preprint: https://arxiv.org/abs/2509.07745)
+
+## License
+
+© 2025-2026 Levent Erdost. This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt it, including commercially, as long as you give appropriate credit to Levent Erdost, link to the license and indicate if changes were made.
